@@ -1,3 +1,6 @@
+The docs can be seen here:
+* https://phtj.github.io/gs-JSON
+
 For doc generation, we are using TypeDoc:
 * http://typedoc.org/
 
@@ -8,7 +11,7 @@ To install the TypeDoc dependencies on your local computer, clone this repositor
 * npm install
 
 After installing, to generate the documentation, start GitShell in the repository root folder and type:
-* npm run build-docs
+* npm run docs
 
 To document your code, you just add comments to your code, following the TypeDoc guide:
 * http://typedoc.org/guides/doccomments/
