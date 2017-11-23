@@ -1,5 +1,5 @@
 The docs can be seen here:
-* https://phtj.github.io/gs-JSON
+* https://phtj.github.io/gs-json
 
 For doc generation, we are using TypeDoc:
 * http://typedoc.org/
