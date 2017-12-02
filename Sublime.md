@@ -55,4 +55,5 @@ This package is configured using the tslint json file.
 TSLink also has fixers. 
 
 In order to automatically fix errors in source files, run TSLint on the command line like this:
-`tslink --fix *`
+
+`tslint --type-check --project --fix tsconfig.json src/**/*.ts`
