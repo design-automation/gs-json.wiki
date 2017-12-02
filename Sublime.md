@@ -49,3 +49,10 @@ For linking the SublimeLinter to TSLink,  install the linking package using Subl
 
 This package is configured using the tslint json file. 
 * https://github.com/phtj/gs-json/blob/master/tslint.json
+
+## Linting Fixers
+
+TSLink also has fixers. 
+
+In order to automatically fix errors in source files, run TSLint on the command line like this:
+`tslink --fix *`
