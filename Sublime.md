@@ -56,4 +56,4 @@ TSLink also has fixers.
 
 In order to automatically fix errors in source files, run TSLint on the command line like this:
 
-`tslint --type-check --project --fix tsconfig.json src/**/*.ts`
+`tslint --project tsconfig.json --fix src/**/*.ts`
